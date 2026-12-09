@@ -1,0 +1,377 @@
+@media (min-width: 768px) {
+    *{
+    box-sizing : border-box;
+    margin : 0px;
+    overflow-x: hidden;
+}
+body{
+    background-color : #f4debf;
+    color : #fff;
+    font-size : 16px;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height : 3rem;
+    width : 100vw;
+}
+header{
+    display : flex;
+    flex-direction: row;
+    width : 100vw;
+    height : 30vh;
+    background-color: #4d3417;
+    border-bottom : 2px solid #fff;
+}
+.profil{
+    align-items : center;
+    justify-content : flex-start;
+    width : 45vw;
+    display : flex;
+    flex-direction: row;
+}
+.placePhoto{
+    width : 30%;
+    height : 100%;
+    display :flex;
+    align-items : center;
+    justify-content: center;
+}
+.imgProfil{   
+    width : 90%;
+    height : 80%;
+    object-fit : cover;
+    display: block;
+    border-radius : 50%;
+}
+.entete{
+    width : 76%;
+    height : 100%;
+    text-align: center;
+    display : flex;
+    flex-direction : column;
+    justify-content : center;
+    align-items: center;
+}
+.coordonnee{
+    width : 50%;
+    display: flex;
+    flex-direction: column;
+    align-items : space-between;
+}
+.coordonnee .part{
+    display : flex;
+    flex-direction : row;
+    width: 100%;
+    height: 50%;
+    font-size: 1rem;
+    align-items : center;
+    gap : 25px;
+}
+.coordonnee ul{
+    padding-left: 3%;
+    width:35%;
+    display : flex;
+    flex-direction :row;
+    align-items : center;
+    list-style : none;
+}
+
+a{
+    text-decoration: none;
+    color : #fff;
+    padding : 5px;
+}
+a:hover{
+    border-bottom : 1px solid #fff;
+    border-radius: 5px;
+    background: linear-gradient(to top, #d2b48c4d, #ffffff4d);
+}
+a:active{
+    color : #333;
+}
+.icon{
+    width : 30px;
+    height : 30px;
+    border-radius : 100px;
+    margin-left : 0px;
+}
+.principale{
+    display : flex;
+    flex-direction : row;
+
+}
+.leftPage{
+    width : 15vw;
+    height : 200vh;
+    display : flex;
+    flex-direction : column;
+    gap : 10%;
+    border-right : 1px solid #4d3417;
+    color : #333;
+    background-color: #f4debf;
+}
+
+.leftPage h2{
+    color : #4d3417;
+    border : 1px solid #3c2811;
+    border-radius: 5px;
+    width: 5 rem;
+    text-align: center;
+}
+.leftPage article{
+    background: linear-gradient(to bottom, #d2b48c, #f4debf);
+    width : 100%;
+    height : 100%;
+    display : flex;
+    flex-direction : column;
+    text-align : start;
+    border-radius: 5px;
+}
+.rightPage{
+    width : 100%;
+    height : 150vh;
+    display : flex;
+    flex-direction : column;
+    align-items : center;
+    justify-content : space-between;
+    line-height : 2rem;
+    background-color : #f4debf;
+    color : #333;
+}
+.rightPage article{
+    width : 90%;
+    height : 30%;
+    display : flex;
+    flex-direction : column;
+    text-align : start;
+}
+.rightPage h2{
+    text-align : center;
+    color: #fff;
+    background-color : #4d3417;
+    width: 100%;
+    height : auto;
+    overflow: hidden;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.rightPage ul{
+    display : flex;
+    align-items : flex-start;
+    margin : 30px;
+    text-align: start;
+    flex-direction : column;
+}
+.rightPage li{
+    width : 100%;
+    height : auto;
+    line-height: 25 px;
+    overflow: hidden;
+}
+
+.rightPage .description{
+    width : 100%;
+    height : 100%;
+    display : flex;
+    align-items: center;
+    justify-content : center;
+}
+footer{
+    width : 100%;
+    height : 15vh;
+    text-align : center;
+    background-color: #333;
+    margin-top : 5vh;
+}
+}
+
+@media (max-width : 768px) {
+    
+
+    *{
+    box-sizing : border-box;
+    margin : 0px;
+    overflow-x: hidden;
+}
+body{
+    background-color : #f4debf;
+    color : #fff;
+    font-size : 16px;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height : 3rem;
+}
+header{
+    width : 768px;
+    font-size: 0.5 rem;
+    display : flex;
+    flex-direction: column;
+    width : 100vw;
+    height : 40vh;
+    background-color: #4d3417;
+    border-bottom : 2px solid #fff;
+}
+.profil{
+    width : 90%;
+    height : 60%;
+    display : flex;
+    flex-direction: row;
+}
+.placePhoto{
+    width : 12%;
+    height : 100%;
+    display :flex;
+    align-items : center;
+    justify-content: center;
+}
+.imgProfil{   
+    width : 90%;
+    height : 85%;
+    object-fit : cover;
+    display: block;
+    border-radius : 50%;
+    border : 1px solid #fff;
+}
+.entete{
+    width : 40%;
+    height : 100%;
+    text-align: center;
+    display : flex;
+    flex-direction : column;
+    justify-content : center;
+    align-items: center;
+    padding-left: 20px;
+}
+.coordonnee{
+    width : 50%;
+    display: flex;
+    flex-direction: column;
+}
+.coordonnee .part{
+    display : flex;
+    flex-direction : row;
+    width: 100%;
+    height: 50%;
+    align-items : center;
+    font-size: 1rem;
+}
+.coordonnee ul{
+    
+    padding-left: 30px;
+    width: 33%;
+    height : 70%;
+    display : flex;
+    flex-direction :row;
+    align-items : center;
+    list-style : none;
+    overflow: hidden;
+}
+
+a{
+    text-decoration: none;
+    color : #fff;
+    width : 90%;
+    height : 30%;
+    font-size: 12px;
+    padding : 5px;
+}
+a:hover{
+    border-bottom : 1px solid #fff;
+    border-radius: 5px;
+    background: linear-gradient(to top, #d2b48c4d, #ffffff4d);
+}
+a:active{
+    color : #333;
+}
+.icon{
+    width : 30px;
+    height : 30px;
+    border-radius : 100px;
+    margin-left : 0px;
+}
+.principale{
+    display : flex;
+    flex-direction : row;
+
+}
+.leftPage{
+    width : 25%;
+    height : 150vh;
+    display : flex;
+    flex-direction : column;
+    gap : 5%;
+    border-right : 1px solid #4d3417;
+    color : #333;
+}
+
+.leftPage h2{
+    color : #fff;
+    width: 100%;
+    text-align: center;
+    font-size: 18px;
+    border : 1px solid #3c2811;
+    border-radius: 5px;
+    border-bottom: 1px solid #fff;
+}
+.leftPage article{
+    background: linear-gradient(to bottom, #d2b48c, #f4debf);
+    width : 100%;
+    height : auto;
+    display : flex;
+    flex-direction : column;
+    text-align : start;
+    line-height: 0.4 rem;
+}
+.rightPage{
+    width : 100%;
+    height : 150vh;
+    display : flex;
+    flex-direction : column;
+    align-items : center;
+    justify-content : space-between;
+    line-height : 30px;
+    background-color : #f4debf;
+    color : #000;
+}
+.rightPage article{
+    width : 95%;
+    height : 40%;
+    display : flex;
+    flex-direction : column;
+    text-align : start;
+    font-size: 14px;
+}
+.rightPage h2{
+    text-align : center;
+    background-color : #4d3417;
+    height : 40px;
+    border: 1px solid #4d3417;
+    color : #fff;
+    border-radius : 5px;
+}
+.rightPage ul{
+    width : 100%;
+    height : 100%;
+    display : flex;
+    flex-direction: column;
+    align-items : center;
+}
+.rightPage li{
+    width : 100%;
+    height : 20%;
+    line-height: 25 px;
+}
+.rightPage .description{
+    width : 100%;
+    height : 100%;
+    display : flex;
+    align-items: center;
+    justify-content : center;
+    flex-wrap: wrap;
+}
+footer{
+    width : 100%;
+    height : 15vh;
+    text-align : center;
+    background-color: #333;
+    margin-top : 5vh;
+}
+}
